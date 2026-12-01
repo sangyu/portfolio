@@ -26,10 +26,6 @@ page-layout: full
 
 
   
-  <div class="cv-pub">
-    <strong>Xu S</strong>, Zhang X, Stewart JC, Ho J, Choudhury D, Wang Z, Claridge-Chang A. <a href="https://doi.org/10.64898/2026.07.01.735755" target="_blank">Contextualized phenovectors reveal a <em class="species">Drosophila</em>
-    serotonergic circuit controlling satiety.</a> <em>Science Advances</em>, accepted for publication. Preprint: bioRxiv 2026.
-  </div>
   
 
 
@@ -75,6 +71,10 @@ page-layout: full
   <!-- PREPRINTS -->
   <h2 class="cv-section-title">Preprints and Papers in Preparation</h2>
 
+  <div class="cv-pub">
+    <strong>Xu S</strong>, Zhang X, Stewart JC, Ho J, Choudhury D, Wang Z, Claridge-Chang A. <a href="https://doi.org/10.64898/2026.07.01.735755" target="_blank">Contextualized phenovectors reveal a <em class="species">Drosophila</em>
+    serotonergic circuit controlling satiety.</a> bioRxiv 2026.
+  </div>
   <div class="cv-pub">
     Zhang X, <strong>Xu S</strong>, Ho J, Stewart JC, Claridge-Chang A. <a href="https://www.biorxiv.org/content/10.64898/2026.03.13.711740v1" target="_blank">A mushroom-body output neuron that mediates octopamine-driven and hunger-motivated feeding in <em class="species">Drosophila</em>.</a> bioRxiv 2026.
   </div>

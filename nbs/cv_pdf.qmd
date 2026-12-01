@@ -100,8 +100,6 @@ format:
   v(0.3em)
 }
 
-#pub[*Xu S*, Zhang X, Stewart JC, Ho J, Choudhury D, Wang Z, Claridge-Chang A. Contextualized phenovectors reveal a _Drosophila_ serotonergic circuit controlling satiety. _Science Advances_, accepted for publication. Preprint: bioRxiv 2026, doi:10.64898/2026.07.01.735755.]
-
 #pub[*Xu S*, Zhang X, Cheung KY, Mai Y, Wu Y, Claridge-Chang A. Long-Stokes-Shift mScarlet3 as a structural marker for two-photon imaging. _microPublication Biology_ 2026. doi:10.17912/micropub.biology.002142.]
 
 #pub[Lu Z\*, Anns J\*, Mai Y\*, Zhang R, Lian K, Lee NM, Hashir S, Wang L, Li Y, Castillo-Gonzalez AR, Ho J, Choi H, *Xu S\*†*, Claridge-Chang A†. Getting over ANOVA: estimation graphics for multi-group comparisons. _Nature Methods_ 2026. doi:10.1038/s41592-026-03187-7. (Co-corresponding.)]
@@ -115,6 +113,8 @@ format:
 #pub[Kim J, Pignatelli M, *Xu S*, Itohara S, Tonegawa S. Antagonistic negative and positive neurons of the basolateral amygdala. _Nature Neuroscience_ 2016; 19(12):1636–1646.]
 
 == Preprints and Papers in Preparation
+
+#pub[*Xu S*, Zhang X, Stewart JC, Ho J, Choudhury D, Wang Z, Claridge-Chang A. Contextualized phenovectors reveal a _Drosophila_ serotonergic circuit controlling satiety. bioRxiv 2026. doi:10.64898/2026.07.01.735755.]
 
 #pub[Zhang X, *Xu S*, Ho J, Stewart JC, Claridge-Chang A. A mushroom-body output neuron that mediates octopamine-driven and hunger-motivated feeding in _Drosophila_. bioRxiv 2026. doi:10.64898/2026.03.13.711740.]
 

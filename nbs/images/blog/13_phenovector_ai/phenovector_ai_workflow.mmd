@@ -1,0 +1,49 @@
+%% Source of phenovector_ai_workflow.svg/.png. Rendered with Quarto (gfm, mermaid-format: svg), then recoloured:
+%% clusters #f7f9fb/#cdd8df, links and arrowheads #657786, edge labels on #ffffff; PNG is a 2x headless-Chrome screenshot.
+flowchart TB
+    H["<div style='width:650px'><b>PhenoVector AI</b><br/>I choose the question and steer the analysis throughout</div>"]:::human
+
+    subgraph DEV["1 · Develop"]
+        direction LR
+        C["<b>Coordinating agent</b><br/>Plan bounded tasks<br/>and integrate the work"]:::agent
+        W["<b>Worker agents</b><br/>Write and revise<br/>analysis code"]:::agent
+        T["<b>Synthetic cohorts</b><br/>Test planted effects<br/>and nulls"]:::evidence
+        C <--> W <--> T
+    end
+
+    subgraph RUN["2 · Approve and run"]
+        direction LR
+        A["<b>I review the code</b><br/>Approve the script<br/>and register its hash"]:::human
+        X["<b>I run it locally</b><br/>Approved code reads<br/>the restricted data"]:::human
+        O["<b>Agent-facing outputs</b><br/>Cohort aggregates over<br/>≥5 participants: the only<br/>real data agents see"]:::evidence
+        A --> X --> O
+    end
+
+    subgraph REV["3 · Review"]
+        direction LR
+        F["<b>Frozen evidence</b><br/>Code, aggregates<br/>and draft claims"]:::evidence
+        R1["<b>Calculation</b><br/>Code and numbers"]:::reviewer
+        R2["<b>Claims</b><br/>Evidence and uncertainty"]:::reviewer
+        R3["<b>Prior art</b><br/>Literature and methods"]:::reviewer
+        R4["<b>Insights</b><br/>Missed observations<br/>and overinterpretation"]:::reviewer
+        R5["<b>Cold reader</b><br/>Before release: public<br/>draft and literature only"]:::reviewer
+        I["<b>Coordinator checks</b><br/>Verify findings and<br/>make corrections; changed<br/>code returns to step 1"]:::agent
+        F --> R1 & R2 & R3 & R4 & R5 --> I
+    end
+
+    subgraph PUB["4 · Check and publish"]
+        direction LR
+        L["<b>Claim ledger</b><br/>Check registered numbers<br/>against saved outputs"]:::evidence
+        P["<b>I decide what to publish</b><br/>Review the evidence<br/>and the public material"]:::human
+        L --> P
+    end
+
+    H --> DEV
+    DEV -->|Tests pass| RUN
+    RUN --> REV
+    REV --> PUB
+
+    classDef human fill:#fff0dc,stroke:#b97c32,color:#503815,stroke-width:1.5px
+    classDef agent fill:#edf3fa,stroke:#8aa5bf,color:#173047
+    classDef evidence fill:#e5f4ef,stroke:#71a794,color:#194b3c
+    classDef reviewer fill:#f0edfa,stroke:#a195bf,color:#42335e

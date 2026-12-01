@@ -26,7 +26,7 @@ page-layout: full
 
   <div class="research-card">
     <div class="research-card-thumb"><img src="images/tools/destra.png" alt="DESTRA phenovectors: manipulations clustered by their full behavioral effect-size profile"></div>
-    <span class="output-tag">Science Advances (accepted)</span>
+    <span class="output-tag">bioRxiv 2026</span>
     <h3>DESTRA</h3>
     <p>
       <b>D</b>elta <b>e</b>thomic <b>s</b>tate-<b>t</b>ransition <b>r</b>ecapitulation <b>a</b>ssessment.

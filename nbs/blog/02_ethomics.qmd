@@ -11,7 +11,7 @@ drafted_with: "GPT-5.5 Thinking"
 ## When one metric lies, the whole behavioral profile tells the truth.
 
 ::: {.callout-note appearance="simple"}
-**Update, November 2026:** this paper has been accepted for publication in *Science Advances*. The preprint remains on [bioRxiv &nearr;](https://doi.org/10.64898/2026.07.01.735755).
+**Update, November 2026:** I presented this work as a poster at the Biological Data Science meeting at Cold Spring Harbor Laboratory. The preprint is on [bioRxiv &nearr;](https://doi.org/10.64898/2026.07.01.735755).
 :::
 
 ::: {.callout-note title="The method in one glance"}
