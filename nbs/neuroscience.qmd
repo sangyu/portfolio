@@ -12,7 +12,7 @@ page-layout: full
 <div class="research-grid">
 
   <div class="research-card">
-    <span class="output-tag">bioRxiv 2026</span>
+    <span class="output-tag">Science Advances (accepted)</span>
     <h3>Ethomics &mdash; What Is a Hungry Fly?</h3>
     <p>
       High-dimensional behavioural state benchmarking in <em class="species">Drosophila</em>.

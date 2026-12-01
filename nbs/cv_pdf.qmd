@@ -61,11 +61,11 @@ format:
   v(0.5em)
 }
 
-#entry([Senior Research Fellow — Duke-NUS Medical School, Singapore], [2026–present])[
+#entry([Senior Research Fellow — Claridge-Chang Lab, Duke-NUS Medical School, Singapore], [2026–present])[
   Computational ethomics pipelines for internal state inference and epitranscriptomics workflows for native RNA modification mapping. Developing agentic LLM evaluation systems for scientific reasoning — grounded analytical outputs feed adversarial multi-agent critique and structured manuscript assessment pipelines.
 ]
 
-#entry([Senior Research Fellow / Research Fellow — IMCB, A\*STAR Singapore], [2017–2026])[
+#entry([Senior Research Fellow / Research Fellow — Claridge-Chang Lab, IMCB, A\*STAR, Singapore], [2017–2026])[
   Wrote and won a SGD 300,000 National Medical Research Council Young Individual Research Grant as sole investigator; ran it for four years (2021–2025) with one research assistant, whom I trained in genetics, assay development, automatic behavior tracking and pose estimation, machine learning, and native RNA sequencing.
 
   Co-developed DABEST 2.0, an estimation statistics framework for visualising effect sizes and uncertainty; predecessor has 2,000+ citations. Built DESTRA, a ground-truth-referenced benchmarking approach for high-dimensional behavioural states, showing that perturbations can shift individual metrics without recapitulating the full target state — presented as an invited talk at APDNC3 / RIKEN 2024.
@@ -73,9 +73,15 @@ format:
   Developed automated behavioural classification pipelines for large-scale ethological data; contributed to novel optogenetic silencing tools (_Nature Communications_ 2024) and long-Stokes-shift fluorescent markers for two-photon imaging (_microPublication Biology_ 2026).
 ]
 
-#entry([Postdoctoral Associate — Tonegawa Lab, MIT], [2016–2017])[
+#entry([Postdoctoral Associate — Tonegawa Lab, Picower Institute for Learning and Memory, MIT], [2016–2017])[
   Designed the first olfactory-cued rodent intertemporal choice task, translating a paradigm from human preference evaluation to allow precise neural recording at the decision point, including _in vivo_ optrode electrophysiology of dorsal raphe neurons. Built a psychometric model predicting choice probability as a function of delay; dorsal raphe serotonergic activation increased patience while silencing drove impulsivity (_Current Biology_ 2017, co-corresponding). Also contributed to studies of noradrenergic attentional circuits (_PNAS_ 2020) and basolateral amygdala valence encoding (_Nature Neuroscience_ 2016).
 ]
+
+#entry([Research Assistant — Ingham Lab, IMCB, A\*STAR, Singapore], [2007–2008])[Zebrafish genetics.]
+
+#entry([Undergraduate Researcher — Zuker Lab, UC San Diego], [2005–2007])[Molecular cloning and fly neurogenetics.]
+
+#entry([Undergraduate Researcher — Traver Lab, UC San Diego], [2005–2006])[Zebrafish genetics.]
 
 == Education
 
@@ -94,9 +100,7 @@ format:
   v(0.3em)
 }
 
-#pub[*Xu S*, Zhang X, Stewart JC, Ho J, Choudhury D, Wang Z, Claridge-Chang A. Contextualized phenovectors reveal a _Drosophila_ serotonergic circuit controlling satiety. (in revision, _Science Advances_). bioRxiv 2026.]
-
-#pub[Zhang X, *Xu S*, Ho J, Stewart JC, Claridge-Chang A. A mushroom-body output neuron that mediates octopamine-driven and hunger-motivated feeding in _Drosophila_. bioRxiv 2026.]
+#pub[*Xu S*, Zhang X, Stewart JC, Ho J, Choudhury D, Wang Z, Claridge-Chang A. Contextualized phenovectors reveal a _Drosophila_ serotonergic circuit controlling satiety. _Science Advances_, accepted for publication. Preprint: bioRxiv 2026, doi:10.64898/2026.07.01.735755.]
 
 #pub[*Xu S*, Zhang X, Cheung KY, Mai Y, Wu Y, Claridge-Chang A. Long-Stokes-Shift mScarlet3 as a structural marker for two-photon imaging. _microPublication Biology_ 2026. doi:10.17912/micropub.biology.002142.]
 
@@ -106,9 +110,19 @@ format:
 
 #pub[Bari A, *Xu S*, Pignatelli M, Takeuchi D, Feng J, Li Y, Tonegawa S. Differential attentional control mechanisms by two distinct noradrenergic pathways. _PNAS_ 2020; 117(46):29080–29089.]
 
-#pub[*Xu S†*, Das G, Hueske E, Tonegawa S†. Dorsal raphe serotonergic neurons control intertemporal choice under trade-off. _Current Biology_ 2017; 27(22):3440–3451. (Co-corresponding.)]
+#pub[*Xu S†*, Das G, Hueske E, Tonegawa S†. Dorsal raphe serotonergic neurons control intertemporal choice under trade-off. _Current Biology_ 2017; 27(20):3111–3119.e3. doi:10.1016/j.cub.2017.09.008. (Co-corresponding.)]
 
 #pub[Kim J, Pignatelli M, *Xu S*, Itohara S, Tonegawa S. Antagonistic negative and positive neurons of the basolateral amygdala. _Nature Neuroscience_ 2016; 19(12):1636–1646.]
+
+== Preprints and Papers in Preparation
+
+#pub[Zhang X, *Xu S*, Ho J, Stewart JC, Claridge-Chang A. A mushroom-body output neuron that mediates octopamine-driven and hunger-motivated feeding in _Drosophila_. bioRxiv 2026. doi:10.64898/2026.03.13.711740.]
+
+#pub[*Xu S*, Claridge-Chang A. Whorlmap: an uncertainty-aware heatmap. In preparation. Software and figures: #link("https://sangyu.github.io/whorlmap-paper/")[sangyu.github.io/whorlmap-paper].]
+
+#pub[Yusoff H, Claridge-Chang A, *Xu S†*. Starvation induces an isoform switch in the _Drosophila_ trehalose transporter Tret1-1, favouring the long, glia-enriched protein isoform. In preparation. (Senior and corresponding author.)]
+
+#pub[Yusoff H, Claridge-Chang A, *Xu S†*. A genetic anchor for the sociality of feeding. In preparation. (Senior and corresponding author.)]
 
 == Grants
 
@@ -119,7 +133,6 @@ format:
 == Recognition
 
 #award[Outstanding Short Talk Award — Neuroscience Singapore 2025]
-#award[Young Individual Research Grant (SGD \$300,000) — National Medical Research Council, Singapore, 2021–2025]
 #award[Walle Nauta Award for Excellence in Graduate Teaching — MIT, 2011]
 #award[National Science Scholarship — A\*STAR, Singapore, 2004–2013]
 #award[Honourable Mention — Singapore Physics Olympiad, 2002]
@@ -127,10 +140,10 @@ format:
 == Technical Skills
 
 #text(size: 9.5pt)[
-  Python · R · Git · nbdev · Quarto · pandas · NumPy · SciPy · PyTorch · matplotlib · LLM-as-Judge · DSPy · LangGraph · Claude API · agentic evals · adversarial red-teaming · bootstrap CI · effect size estimation · uncertainty quantification · causal inference · A/B testing · experimental design · Oxford Nanopore · direct RNA-seq · epitranscriptomics · DeepLabCut · SLEAP · SQL
+  Optogenetics · _in vivo_ optrode electrophysiology · two-photon imaging · _Drosophila_ neurogenetics · mouse neurogenetics · zebrafish genetics · behavioural assay design · Python · R · MATLAB · Git · nbdev · Quarto · pandas · NumPy · SciPy · PyTorch · matplotlib · DABEST · LLM-as-Judge · DSPy · LangGraph · Claude API · agentic evals · adversarial red-teaming · bootstrap CI · effect size estimation · uncertainty quantification · causal inference · A/B testing · experimental design · Oxford Nanopore · direct RNA-seq · epitranscriptomics · DeepLabCut · SLEAP · SQL
 ]
 
-== Teaching
+== Presentations
 
 #let teach(title, date) = {
   grid(
@@ -145,11 +158,32 @@ format:
   v(0.05em)
 }
 
+#teach[Contextualized phenovectors reveal a _Drosophila_ serotonergic circuit controlling satiety (poster)][2026]
+#subline[Biological Data Science, Cold Spring Harbor Laboratory, NY]
+#teach[Contextualized phenovectors reveal a _Drosophila_ serotonergic circuit controlling satiety (seminar)][2026]
+#subline[Picower Institute for Learning and Memory seminar, MIT Department of Brain and Cognitive Sciences]
+#teach[Research seminar][2026]
+#subline[Brandeis University]
+#teach[Multi-modal transcriptomic mapping of neural states (Outstanding Short Talk)][2025]
+#subline[Neuroscience Singapore 2025]
+#teach[A feeding ethome in _Drosophila_ reveals Trh neurons regulate satiety (invited talk)][2024]
+#subline[APDNC3, RIKEN, Wako City, Saitama, Japan]
+#teach[Differential regulation of feeding and locomotion by 5-HT neurons in _Drosophila melanogaster_][2019]
+#subline[Cell Symposia: Neurometabolism]
+#teach[Control of intertemporal choice by dorsal raphe serotonergic neurons (invited talk)][2019]
+#subline[Advances and Convergences in 5-HT Research, CoSyNe, Lisbon, Portugal]
+#teach[Espresso: a novel feeding assay for _Drosophila_ (poster)][2018]
+#subline[Neurofly, Krakow, Poland]
+#teach[The role of serotonin projections in VTA in temporal discounting of reward (invited poster)][2015]
+#subline[Motivational Circuits in Natural and Learned Behaviors, HHMI Janelia Research Campus]
+
+== Teaching
+
 #teach[*Modern Data Analysis for Biomedical Research* (Teaching Assistant, recurring)][Duke-NUS, 2021–2023]
 #subline[GMS6812 Modern Data Analysis for Biomedical Research — Feb 2022, Feb 2023]
 #subline[Evidence Session: Modern Data Analysis for Biomedical Research — Oct 2021, Oct 2022]
 #v(0.3em)
-#teach[*Graduate and undergraduate courses* (Teaching Assistant)][MIT, 2009–2011]
+#teach[*Graduate and undergraduate courses* (Teaching Assistant)][MIT Department of Brain and Cognitive Sciences, 2009–2011]
 #subline[_Walle Nauta Award for Excellence in Graduate Teaching_, MIT, 2011]
 #subline[9.013 Molecular and Cellular Neuroscience II — Spring 2011]
 #subline[9.301 Neural Plasticity in Learning and Memory — Spring 2010]
@@ -172,11 +206,11 @@ format:
 
 == Service
 
-#teach[*Society for Neuroscience, Singapore Chapter*][Singapore, 2018–2024]
+#teach[*Society for Neuroscience, Singapore Chapter* (Executive Committee)][Singapore, 2018–2024]
 #subline[Treasurer — 2021–2024]
 #subline[Director of Membership — 2018–2020]
 #v(0.3em)
-#teach[*Journal reviewing* — _Scientific Reports_][]
+#teach[*Journal Reviewer* — _Scientific Reports_][ongoing]
 #v(0.3em)
 #teach[*Outreach and public engagement*][]
 #subline[Drawing Neurons, art–science collaboration (scientist collaborator) — exhibited at the Neuroscience Singapore Symposium and The Substation, Singapore, 2019]
